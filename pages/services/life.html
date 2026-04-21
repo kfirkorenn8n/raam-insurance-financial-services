@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ביטוח חיים | ראם ביטוח ופיננסים</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Assistant:wght@300;400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../../styles/main.css">
+<link rel="stylesheet" href="../../styles/pages/service.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="../../index.html">
+      <img src="../../assets/images/brand/logo.jpeg" alt="ראם">
+      <div class="nav-brand-text">
+        <div class="nav-brand-name">ראם</div>
+        <div class="nav-brand-sub">ביטוח ופיננסים</div>
+      </div>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a class="nav-link" href="../../index.html">בית</a></li>
+      <li class="nav-item"><a class="nav-link" href="../about.html">אודות</a></li>
+      <li class="nav-item" id="services-nav-item">
+        <a class="nav-link has-caret active" onclick="toggleDropdown(event)">שירותי החברה</a>
+        <div class="nav-dropdown" id="services-dropdown"></div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="../partners.html">שותפים</a></li>
+      <li class="nav-item"><a class="nav-link" href="../../index.html#blog">בלוג</a></li>
+    </ul>
+
+    <div style="display:flex; align-items:center; gap:12px;">
+      <a class="nav-phone" href="tel:0300000000">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        03-000-0000
+      </a>
+      <a class="btn btn-primary" href="#contact">צור קשר</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="תפריט" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <nav class="mobile-menu-nav">
+    <a class="mobile-menu-phone" href="tel:0300000000">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      03-000-0000
+    </a>
+    <a class="mobile-menu-link" href="../../index.html">בית</a>
+    <a class="mobile-menu-link" href="../about.html">אודות</a>
+    <div class="mobile-menu-link" onclick="toggleMobileServices()">
+      שירותי החברה
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="mobile-services-arrow"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+    <div class="mobile-menu-services" id="mobile-services-list"></div>
+    <a class="mobile-menu-link" href="../partners.html">שותפים</a>
+    <a class="mobile-menu-link" href="../../index.html#blog">בלוג</a>
+    <a class="mobile-menu-link" href="../../index.html#faq">שאלות נפוצות</a>
+  </nav>
+  <div class="mobile-menu-ctas">
+    <a class="btn btn-primary btn-lg" href="#contact">קבלת הצעת מחיר</a>
+    <a class="btn btn-ghost-light btn-lg" href="https://wa.me/972500000000" target="_blank">שלחו לנו WhatsApp</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="service-hero">
+  <div class="service-hero-deco"></div>
+  <div class="container service-hero-inner">
+    <div>
+      <a class="service-breadcrumb" href="../../index.html#services">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        שירותי החברה
+      </a>
+      <div class="service-hero-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+      </div>
+      <h1 class="h1">ביטוח <span>חיים</span></h1>
+      <p class="service-hero-lede">ביטחון כלכלי מלא למשפחתך — בכל תרחיש. תוכניות גמישות המותאמות לשלב החיים שלך, לגובה ההכנסה ולצרכיך האישיים.</p>
+      <div class="service-hero-cta">
+        <a class="btn btn-primary btn-lg" href="#contact">לקבלת הצעת מחיר</a>
+        <a class="btn btn-ghost btn-lg" href="#what-is">קרא עוד</a>
+      </div>
+      <div class="service-hero-badges">
+        <div class="service-hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2l-3.5-3.5a1 1 0 00-1.4 1.4l4.2 4.2a1 1 0 001.4 0l10-10a1 1 0 00-1.4-1.4L9 16.2z"/></svg>
+          ייעוץ ללא עלות
+        </div>
+        <div class="service-hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2l-3.5-3.5a1 1 0 00-1.4 1.4l4.2 4.2a1 1 0 001.4 0l10-10a1 1 0 00-1.4-1.4L9 16.2z"/></svg>
+          השוואה בין כל החברות
+        </div>
+        <div class="service-hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2l-3.5-3.5a1 1 0 00-1.4 1.4l4.2 4.2a1 1 0 001.4 0l10-10a1 1 0 00-1.4-1.4L9 16.2z"/></svg>
+          ליווי מלא בתביעות
+        </div>
+      </div>
+    </div>
+    <div class="service-hero-visual">
+      <div class="service-hero-img"></div>
+      <div class="service-hero-float">
+        <div class="service-hero-float-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <div>
+          <div class="service-hero-float-label">משפחות מוגנות</div>
+          <div class="service-hero-float-value">2,400+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IS -->
+<section class="section" id="what-is">
+  <div class="container">
+    <div class="svc-two-col">
+      <div class="svc-two-col-img">
+        <div class="svc-img-ph"></div>
+      </div>
+      <div class="svc-two-col-text">
+        <span class="eyebrow">הגדרה</span>
+        <h2 class="h2">מהו ביטוח <span>חיים?</span></h2>
+        <p>ביטוח חיים הוא חוזה בין המבוטח לחברת הביטוח, לפיו תשלם החברה סכום כסף מוסכם מראש — סכום חד-פעמי (ריסק) או קצבה חודשית — למוטבים שהוגדרו על ידי המבוטח, במקרה של פטירה.</p>
+        <p>בנוסף לכיסוי מוות, ניתן לשלב בפוליסה כיסוי לאובדן כושר עבודה — שמבטיח הכנסה חודשית אם המבוטח אינו מסוגל לעבוד עקב מחלה או תאונה.</p>
+        <ul class="svc-checklist">
+          <li><strong>כיסוי מוות:</strong> תשלום חד-פעמי למוטבים שמכסה משכנתא, הלוואות וצרכי המשפחה.</li>
+          <li><strong>אובדן כושר עבודה:</strong> קצבה חודשית שמחליפה את ההכנסה כשלא ניתן לעבוד.</li>
+          <li><strong>גמישות מלאה:</strong> ניתן לשנות סכומי כיסוי ולהוסיף רכיבים לאורך חיי הפוליסה.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY IMPORTANT -->
+<section class="section section-soft" id="why">
+  <div class="container">
+    <div class="svc-two-col svc-two-col-reverse">
+      <div class="svc-two-col-text">
+        <span class="eyebrow">חשיבות</span>
+        <h2 class="h2">מדוע ביטוח חיים <span>כל כך חשוב?</span></h2>
+        <p>אירועים בלתי צפויים קורים — ביטוח חיים מבטיח שמשפחתך לא תישאר לבד עם הנטל הכלכלי.</p>
+        <ul class="svc-checklist">
+          <li><strong>הגנה כלכלית למשפחה:</strong> מבטיח שיקיריהם יוכלו לשמור על רמת חייהם גם כשאתה לא נמצא.</li>
+          <li><strong>כיסוי חובות:</strong> אפשר לסלק חובות כמו משכנתא ומונע מהם להכביד על המשפחה.</li>
+          <li><strong>תכנון לטווח ארוך:</strong> מסייע בהבטחת עתיד ילדיך ומימוש תוכניות משפחתיות ארוכות טווח.</li>
+          <li><strong>שקט נפשי:</strong> מאפשר לבני המשפחה להתמקד בהווה, בידיעה שעתידם שלהם מוגן.</li>
+        </ul>
+      </div>
+      <div class="svc-two-col-img">
+        <div class="svc-img-ph"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" id="why-us">
+  <div class="container">
+    <div class="svc-two-col">
+      <div class="svc-two-col-img">
+        <div class="svc-img-ph"></div>
+      </div>
+      <div class="svc-two-col-text">
+        <span class="eyebrow">היתרון שלנו</span>
+        <h2 class="h2">למה לבחור <span>בראם?</span></h2>
+        <p>אנחנו לא רק מוכרים פוליסות — אנחנו בונים תוכנית הגנה מותאמת אישית ומלווים אתכם לאורך כל הדרך.</p>
+        <ul class="svc-checklist">
+          <li><strong>השוואה אובייקטיבית:</strong> עובדים מול כל חברות הביטוח המובילות ומציגים את ההצעה הטובה ביותר — ללא העדפה.</li>
+          <li><strong>יועץ אישי קבוע:</strong> יועץ אחד שמכיר אתכם לעומק לאורך כל הדרך — לא קול אנונימי בטלפון.</li>
+          <li><strong>ליווי בתביעות:</strong> כשמגיע הרגע שבאמת צריך — אנחנו לצדכם, ללא עלות נוספת.</li>
+          <li><strong>סקירה שנתית:</strong> נבצע התאמות לפי שינויי החיים ונחסוך לכם בפרמיה.</li>
+        </ul>
+        <a class="btn btn-primary btn-lg" href="#contact" style="margin-top:8px;">לקבלת הצעת מחיר</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL SERVICES -->
+<section class="section section-dark" id="all-services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">שירותי החברה</span>
+      <h2 class="h2">דואגים לכם <span>לכל מטרה</span></h2>
+      <p>מענה מקצועי בשבעה תחומים מרכזיים, תוך בניית תוכנית כוללת התואמת את שלבי החיים שלכם.</p>
+    </div>
+    <div class="services-full" id="services-full"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">המספרים מדברים</span>
+      <h2 class="h2">שני עשורים של <span>תוצאות</span></h2>
+      <p>מספרים שמעידים על איכות, מחויבות וקשר ארוך טווח עם לקוחותינו.</p>
+    </div>
+    <div class="stats-grid stats-light">
+      <div class="stat-cell">
+        <div class="stat-num"><span class="counter" data-target="18" data-decimals="0">0</span><small>+</small></div>
+        <div class="stat-label">שנות פעילות</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num"><span class="counter" data-target="2.4" data-decimals="1">0</span><small>K</small></div>
+        <div class="stat-label">לקוחות פעילים</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num"><span class="counter" data-target="97" data-decimals="0">0</span><small>%</small></div>
+        <div class="stat-label">שיעור חידוש פוליסות</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num"><span class="counter" data-target="410" data-decimals="0">0</span><small>M₪</small></div>
+        <div class="stat-label">נכסים מנוהלים</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">בלוג · טיפים</span>
+      <h2 class="h2">מאמרים על <span>ביטוח חיים</span></h2>
+      <p>קריאה מומלצת — עדכונים, טיפים מעשיים וכל מה שצריך לדעת לפני שחותמים על פוליסה.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <div class="blog-img">
+          <div class="blog-tag">מדריך</div>
+          <div class="blog-img-ph">LIFE INS · 01</div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">12 באפריל 2026 · 6 דק׳ קריאה</div>
+          <h3 class="blog-title">כמה ביטוח חיים באמת צריך? המדריך לחישוב סכום הכיסוי</h3>
+          <p class="blog-excerpt">הכלל הפשוט: 10 פעמים ההכנסה השנתית. אבל האמת מורכבת יותר. נסביר איך לחשב את הסכום הנכון לפי המצב שלכם.</p>
+          <div class="blog-read">להמשך קריאה ←</div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img">
+          <div class="blog-tag">השוואה</div>
+          <div class="blog-img-ph">LIFE INS · 02</div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">3 באפריל 2026 · 5 דק׳ קריאה</div>
+          <h3 class="blog-title">ריסק מול ביטוח חיים עם חיסכון: מה עדיף לכם?</h3>
+          <p class="blog-excerpt">שתי גישות שונות לחלוטין. ריסק — כיסוי טהור בפרמיה נמוכה. ביטוח עם חיסכון — פוליסה משולבת. ההבדלים המשמעותיים.</p>
+          <div class="blog-read">להמשך קריאה ←</div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img">
+          <div class="blog-tag">טיפ</div>
+          <div class="blog-img-ph">LIFE INS · 03</div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta">24 במרץ 2026 · 4 דק׳ קריאה</div>
+          <h3 class="blog-title">5 טעויות נפוצות בביטוח חיים שעולות ביוקר</h3>
+          <p class="blog-excerpt">מוטב לא מעודכן, כיסוי נמוך מדי, פוליסה ישנה שלא הותאמה — טעויות שרוב המבוטחים עושים ואיך להימנע מהן.</p>
+          <div class="blog-read">להמשך קריאה ←</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT STRIP + FORM -->
+<section class="contact-strip" id="contact">
+  <div class="container contact-strip-inner">
+    <span class="eyebrow" style="justify-content:center;">דברו איתנו</span>
+    <h2 class="h2">מוכנים לפגישת <span>ייעוץ ראשונית?</span></h2>
+    <p>בחרו את הערוץ הנוח לכם — נשמח לחזור אליכם תוך שעתיים בימי עסקים.</p>
+    <div class="contact-channels">
+      <a class="contact-channel" href="https://wa.me/972500000000" target="_blank">
+        <div class="contact-channel-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+        </div>
+        <div class="contact-channel-label">WhatsApp</div>
+        <div class="contact-channel-value">050-000-0000</div>
+      </a>
+      <a class="contact-channel" href="tel:0300000000">
+        <div class="contact-channel-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <div class="contact-channel-label">חייגו עכשיו</div>
+        <div class="contact-channel-value">03-000-0000</div>
+      </a>
+      <a class="contact-channel" href="mailto:info@raam.co.il">
+        <div class="contact-channel-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div class="contact-channel-label">מייל</div>
+        <div class="contact-channel-value">info@raam.co.il</div>
+      </a>
+      <a class="contact-channel" href="#">
+        <div class="contact-channel-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="contact-channel-label">המשרד שלנו</div>
+        <div class="contact-channel-value">רח׳ ההגנה 1, ת״א</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<div class="container" style="margin-bottom: 100px;">
+  <form class="contact-form-wrap" onsubmit="submitForm(event)">
+    <div class="contact-form-info">
+      <span class="eyebrow">הצעת מחיר</span>
+      <h3>קבלו הצעה<br>לביטוח חיים.</h3>
+      <p>מלאו את הטופס ואחד מהיועצים שלנו יחזור אליכם תוך שעתיים — עם הצעה מושוואת מכל חברות הביטוח.</p>
+    </div>
+    <div class="contact-form">
+      <div class="field">
+        <label>שם מלא</label>
+        <input type="text" placeholder="ישראל ישראלי" required>
+      </div>
+      <div class="field">
+        <label>טלפון</label>
+        <input type="tel" placeholder="050-000-0000" required>
+      </div>
+      <div class="field">
+        <label>דואר אלקטרוני</label>
+        <input type="email" placeholder="mail@example.com" required>
+      </div>
+      <div class="field">
+        <label>נושא הפנייה</label>
+        <select required>
+          <option value="ביטוח חיים" selected>ביטוח חיים</option>
+          <option>ביטוח בריאות</option>
+          <option>מחלות קשות</option>
+          <option>ביטוח משכנתא</option>
+          <option>תכנון פרישה</option>
+          <option>תכנון פיננסי</option>
+          <option>תכנון פנסיוני</option>
+          <option>אחר</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>הודעה (אופציונלי)</label>
+        <textarea rows="3" placeholder="ספרו לנו בקצרה..."></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">שליחת פנייה →</button>
+    </div>
+  </form>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-logo">
+          <img src="../../assets/images/brand/logo.jpeg" alt="ראם">
+          <div>
+            <div class="fn">ראם</div>
+            <div class="fs">ביטוח ופיננסים</div>
+          </div>
+        </div>
+        <p>סוכנות ביטוח פיננסית מובילה. ליווי מקצועי בכל תחומי הביטוח, הפרישה והתכנון הפיננסי — מזה למעלה משני עשורים.</p>
+      </div>
+      <div class="footer-col">
+        <h5>עמודים</h5>
+        <ul>
+          <li><a href="../../index.html">בית</a></li>
+          <li><a href="../about.html">אודות</a></li>
+          <li><a href="../../index.html#services">שירותים</a></li>
+          <li><a href="../partners.html">שותפים</a></li>
+          <li><a href="../../index.html#blog">בלוג</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>הביטוחים שלנו</h5>
+        <ul id="footer-services"></ul>
+      </div>
+      <div class="footer-col">
+        <h5>צור קשר</h5>
+        <ul>
+          <li><a href="tel:0300000000">03-000-0000</a></li>
+          <li><a href="mailto:info@raam.co.il">info@raam.co.il</a></li>
+          <li>רחוב ההגנה 1, תל אביב</li>
+          <li>א׳–ה׳ 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 ראם ביטוח ופיננסים. כל הזכויות שמורות.</div>
+      <div><a href="#">הצהרת נגישות</a>·<a href="#">מדיניות פרטיות</a>·<a href="#">תקנון</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<button class="whatsapp-fab" onclick="openWA()" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+</button>
+
+<script src="../../scripts/core.js" defer></script>
+<script src="../../scripts/pages/service.js" defer></script>
+
+</body>
+</html>

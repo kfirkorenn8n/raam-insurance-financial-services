@@ -1,0 +1,17 @@
+{
+  "name": "ראם ביטוח ופיננסים",
+  "nameShort": "ראם",
+  "tagline": "ביטוח ופיננסים",
+  "phone": "03-000-0000",
+  "whatsapp": "972500000000",
+  "email": "info@raam.co.il",
+  "address": "רחוב ההגנה 1, תל אביב",
+  "hours": "א׳–ה׳ 09:00–18:00",
+  "founded": 2006,
+  "stats": {
+    "years": 18,
+    "clients": 2400,
+    "renewalRate": 97,
+    "aum": "410M₪"
+  }
+}
